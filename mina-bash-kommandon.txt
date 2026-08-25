@@ -1,0 +1,2 @@
+Jag använde först "mkdir" för att skapa mapparna. Sen navigerade jag till projektmappen med hjälp av "cd".
+Sen skapade jag denna textfilen med "touch". Till sist öppnade jag projektmappen i VS Code och dokumenterade här. 
