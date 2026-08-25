@@ -1,0 +1,2 @@
+# Repository
+Ett gemensamt repository används för att så lätt som möjligt hantera kod, data, dokumentation och versionhistoriker i ett utvecklingsteam. De gör så att man lätt kan arbete på olika platser med olika personer och är en av bästa sätten att programmera i ett team.
