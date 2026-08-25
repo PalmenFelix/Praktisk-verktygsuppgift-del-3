@@ -12,3 +12,6 @@
 * git branch - hanterar branches
 * git push - skickar upp aktuell branch till git-servern
 * git pull - hämtar aktuell branch till git-servern
+
+Repository: Är en lagringsplats som är gjort för att underlätta samarbete och tillgång till data och kod. Commit: Är när man sparar en kod i v id ett visst tillfälle. 
+Versionshistorik: Är en som en lagringslista av olika versioner av ett dokument eller en fil, så man kan gå tillbaka till tidigare vers ioner.
